@@ -1,6 +1,7 @@
 package ovchipkaart;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
+
 public class Kaart {
 
 	private double saldo = 4.00;
@@ -13,10 +14,22 @@ public class Kaart {
 		String geldigTot = datum.format(vervaltOp);
 		return geldigTot;
 	}
+	
 	public double getSaldo() {
 		return saldo;
 	}
 	public boolean getisIngecheckt() {
 		return isIngecheckt;
 	}
+	public void setIsIngecheckt(boolean ingecheckt) {
+	    this.isIngecheckt = ingecheckt;
+	}
+
+	public void setSaldo(double saldo) {
+	    this.saldo = saldo;
+	}
+	public void saldoOphogen(double bedrag) {
+	    saldo += bedrag;
+	}
+
 }

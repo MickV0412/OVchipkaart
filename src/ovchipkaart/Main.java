@@ -8,6 +8,7 @@ public class Main {
 	Paal paal = new Paal();
 	
 	paal.inchecken(kaart);
+	paal.uitchecken(kaart);
 	
 	}
 	
