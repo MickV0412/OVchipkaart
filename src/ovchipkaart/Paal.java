@@ -2,10 +2,8 @@ package ovchipkaart;
 
 public class Paal {
 
-	private boolean inchecken;
 	private double instapTarief = 3.50;
 	Kaart helpKaart = new Kaart();
-
 	public void inchecken(Kaart inchecken) {
 		System.out.println(helpKaart.getisKaartGeldig());
 		
