@@ -24,12 +24,15 @@ public class Kaart {
 	public void setIsIngecheckt(boolean ingecheckt) {
 	    this.isIngecheckt = ingecheckt;
 	}
-
-	public void setSaldo(double saldo) {
-	    this.saldo = saldo;
-	}
 	public void saldoOphogen(double bedrag) {
 	    saldo += bedrag;
 	}
-
+	private locatie vertrekLocatie;
+	
+	public locatie getVertrekLocatie() {
+		return vertrekLocatie;
+	}
+	public void setVertrekLocatie(locatie nieuweLocatie) {
+		this.vertrekLocatie = nieuweLocatie;
+	}
 }
