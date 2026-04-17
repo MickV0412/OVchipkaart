@@ -6,7 +6,10 @@ public class Paal {
 	Kaart helpKaart = new Kaart();
 
 	public void inchecken(Kaart inchecken, locatie locatie) {
-		System.out.println(helpKaart.getisKaartGeldig());
+		if (inchecken.getisKaartGeldig() == false) {
+			System.out.println("Kaart is niet meer geldig!");
+			return;
+		}
 
 		if (inchecken.getSaldo() >= instapTarief) {
 			System.out.println("Voldoende saldo");
@@ -29,7 +32,7 @@ public class Paal {
 			double kosten = instapTarief + (afstand * 0.20);
 			kaart.saldoOphogen(-kosten);
 			System.out.printf("Afstand: %.1f km%n", afstand);
-			System.out.printf("Kosten: €%.2f%n", kosten);
+			System.out.printf("Kosten: \u20ac%.2f%n", kosten);
 			System.out.printf("Je bent uitgecheckt.");
 		} else {
 			System.out.println("Je bent niet ingecheckt.");
